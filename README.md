@@ -1,3 +1,5 @@
+**Türkçe** | [English](README.en.md)
+
 # Görüntü İşleme Tabanlı Konveyör Bant Sistemi
 
 Jetson Orin Nano üzerinde çalışan görüntü işleme modeliyle nesnelerin sınıflandırıldığı ve ESP32-S3 kontrollü servo mekanizmalarıyla fiziksel olarak ayrıştırıldığı prototip.
