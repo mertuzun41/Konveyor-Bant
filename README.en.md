@@ -53,4 +53,4 @@ The conveyor frame and mechanical sorting mechanisms were developed as a team ef
 
 The repository includes the demo video. ESP32 control code, the Jetson application, model weights, and mechanical source files are not included in the current repository.
 
-[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)

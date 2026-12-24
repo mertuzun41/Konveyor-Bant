@@ -53,5 +53,5 @@ Konveyör gövdesi ve mekanik yönlendirme mekanizmaları ekip çalışmasıyla 
 
 Demo videosu bulunur. ESP32 kontrol kodu, Jetson uygulaması, model ağırlıkları ve mekanik kaynak dosyalar mevcut depoda yer almamaktadır.
 
-[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)
 
